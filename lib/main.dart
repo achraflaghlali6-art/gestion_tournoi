@@ -30,14 +30,21 @@ class Acceuil extends StatelessWidget{
               Text('Gestion du tournoi' , style : TextStyle(color : Colors.white),),
               SizedBox(height : 30),
               ElevatedButton(
-             onPressed :(){
+
+               style: ElevatedButton.styleFrom(
+               backgroundColor : Colors.green,
+               foregroundColor : Colors.white,
+               padding : const EdgeInsets.symmetric(horizontal: 40 , vertical : 14),
+               ),
+               onPressed :(){
                 Navigator.push(
                   context ,
                   MaterialPageRoute(builder:(context)=> TeamsScreen()),
                 );
-              },
-              child : Text('Commencer'),
+               },
+               child : Text('Commencer'),
              ),
+             
           ],
         ),
       ),
@@ -55,6 +62,7 @@ class MyApp extends StatelessWidget {
     return  MaterialApp(
       title: 'Gestion Tournoi',
       home: const Acceuil(),
+      debugShowCheckedModeBanner: false,
       theme : ThemeData(
         scaffoldBackgroundColor : Colors.grey.shade200,
         appBarTheme : AppBarTheme(
