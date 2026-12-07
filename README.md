@@ -1,17 +1,34 @@
-# gestion_tournoi
+# Gestion Tournoi
 
-A new Flutter project.
+Application mobile développée avec Flutter et Dart pour organiser un championnat de football.
 
-## Getting Started
+## Fonctionnalités
+- Page d'accueil avec image de fond
+- Ajout et suppression des équipes (8 équipes maximum)
+- Génération automatique du calendrier (tous contre tous)
+- Saisie des scores de chaque match
+- Classement calculé et trié automatiquement (points, différence de buts, buts marqués)
 
-This project is a starting point for a Flutter application.
+## Technologies
+Flutter, Dart, Material Design
 
-A few resources to get you started if this is your first Flutter project:
+## Lancer le projet
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Prérequis : [Flutter](https://docs.flutter.dev/get-started/install) installé.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+git clone https://github.com/achraflaghlali6-art/gestion_tournoi.git
+cd gestion_tournoi
+flutter pub get
+flutter run -d chrome
+```
+
+Pour tester sur un téléphone Android, branche-le en USB (débogage USB activé) puis lance `flutter run`.
+
+## Améliorations prévues
+- Sauvegarde locale des données (SQLite)
+- Historique des confrontations via une API de football
+- Phases finales et 16 équipes
+
+## Auteur
+Achraf Laghlali, étudiant en ingénierie des systèmes d'information et de communication (ENSA El Jadida)
